@@ -8,7 +8,7 @@ A WhatsApp oferece uma forma de integração de aplicações externas, para ter 
 
 ## NETIZAP
 
-O provedor de serviços de mensagem NETIZAP oferece este serviço, acessado através de uma API WEB / HTTP. A utilização comercial da API requer a contratação do serviço, para você obter uma chave de autenticação para uso do serviço, e inclusive fornecer uma chave de autenticação personalizada para testes. Para tal, entre em contato com o Thiago, desenvolvedor/provedor dessa API, no telefone/WhatsApp +55(27)99802-2075
+O provedor de serviços de mensagem NETIZAP oferece este serviço, acessado através de uma API WEB / HTTP. A utilização comercial da API requer a contratação do serviço, para você obter uma chave de autenticação para uso do serviço, e inclusive fornecer uma chave de autenticação personalizada para testes. Para tal, entre em contato com o Thiago, desenvolvedor/provedor dessa API, no telefone/WhatsApp [+55(27)99802-2075](https://api.whatsapp.com/send?phone=+5527998022075), ou pelo e-mail [thiagopedro.br@gmail.com](thiagopedro.br@gmail.com)
 
 ## Integração com a NETIZAP em AdvPL 
 
