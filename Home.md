@@ -1,4 +1,4 @@
-# ** Bem-vindo a documentação da API NETIZAP **
+# Bem-vindo a documentação da API NETIZAP AdvPL 
 
 ## Introdução
 
@@ -16,11 +16,11 @@ Como o provedor de serviços disponibiliza uma URL para acesso via requisições
 
 ## Fonte NETiZAP.prw
 
-A utilização da classe AdvPL NETIZAP requer apenas a compilação do fonte NETiZAP.prw no repositório de objetos (RPO) do ambiente Microsiga/Protheus em questão. Não há nenhuma dependência de LIB / FRAMEWORK AdvPL / plataforma. Pode ser compilado e utilizado em qualquer TOTVS Application Server , Windows ou Linux, 32 ou 64 bits, com build igual ou superior a 7.00.131227. 
+A utilização da classe AdvPL NETIZAP requer apenas a compilação do fonte NETiZAP.prw no repositório de objetos (RPO) do ambiente Microsiga/Protheus em questão. Não há nenhuma dependência de LIB / FRAMEWORK AdvPL / plataforma. O fonte é compatível com o TOTVS Application Server com build igual ou superior a 7.00.131227, independentemente da plataforma em uso (Windows ou Linux, 32 ou 64 bits).
 
 ## Fonte IzapClient.prw
 
-A título de exemplo, o fonte acima possui uma implementação em AdvPL de um programa de exemplo com interface gráfica em AdvPL -- para ser executado a partir do TOTVS SmartClient -- que monta uma interface de demonstração e teste de uso da classe NETIZAP. Junto do fonte ;e disponibilizada uma chave de autenticação para demonstração do envio de mensagens, onde não é possível alterar o numero de telefone de origem. Ela serve para você, por exemplo, enviar uma mensagem para o seu WhatsApp e ver a "mágica" acontecendo :D 
+O fonte acima possui uma implementação em AdvPL de um programa de exemplo com interface gráfica em AdvPL -- para ser executado a partir do TOTVS SmartClient -- que monta uma interface de demonstração e teste de uso da classe NETIZAP. Dentro do fonte, é disponibilizada uma chave de autenticação para demonstração do uso do serviço, onde não é possível alterar o numero de telefone de origem. Ela serve para você, por exemplo, enviar uma mensagem para o seu WhatsApp e ver a "mágica" acontecendo :D 
 
 ## Outras referências técnicas
 
